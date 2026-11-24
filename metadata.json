@@ -1,0 +1,8 @@
+{
+  "name": "BorrowLite",
+  "description": "Fast, simple, and reliable utility payments, airtime & data purchases, bill settlement, and instant airtime borrowing dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
